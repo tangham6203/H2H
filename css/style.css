@@ -1,0 +1,879 @@
+
+body {
+    font-family: sans-serif;
+    background-size: 100%;
+}
+
+.aboutH2h-1 {
+    position: relative;
+    background: url(../images/bg-1.jpg);
+    background-size: auto;
+    height: 850px;
+    overflow: hidden;
+}
+
+.title {
+    position: relative;
+    top: 12%;
+    z-index: 4;
+    display: flex;
+    justify-content: center;
+}
+
+.zoomIn {
+    opacity: 0%;
+    animation: title 1s forwards;
+    animation-delay: 200ms;
+}
+
+@keyframes title{
+    0%{
+      opacity: 100%;
+      transform: scale(0.0);
+    }
+    60%{
+        opacity: 100%;
+      transform: scale(1.2);
+    }
+    100%{
+     opacity: 100%;
+      transform: scale(1);
+    }
+  }
+
+
+.zoomIn img {
+    animation: headerTitle 7s infinite;
+}
+
+@keyframes headerTitle {
+    50% {
+        transform: scale(0.9);
+    }
+  }
+
+.titleBgL {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: 2;
+    width: auto;
+}
+
+.titleBgR {
+    position: absolute;
+    bottom: 0%;
+    right: 0%;
+    z-index: 2;
+    margin-bottom: -3px;
+    width: auto;
+}
+
+.titlepcBgR {
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    z-index: 2;
+}
+
+.titlepcBgL {
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+    z-index: 2;
+    margin-bottom: -3px;
+}
+
+.comicTop {
+    position: absolute;
+    top: 0%;
+    right: 15%;
+    z-index: 3;
+}
+
+.inTop {
+    animation: inTop 1s forwards;
+}
+
+@keyframes inTop {
+    0%{
+        transform: translateY(-200px);
+        opacity: 0
+      }
+}
+
+.counter:not(.is-visible) {
+	visibility: hidden;
+}
+
+.comicL {
+    position: absolute;
+    bottom: 8%;
+    left: 13%;
+    z-index: 3;
+}
+
+.inLeft {
+    animation: inLeft 1s forwards;
+}
+
+@keyframes inLeft {
+    0%{
+        transform: translateX(-200px);
+        opacity: 0;
+      }
+}
+
+.inRight {
+    animation: inRight 1s forwards;
+}
+
+@keyframes inRight{
+    0%{
+        transform: translateX(200px);
+        opacity: 0;
+      }
+}
+
+.comicDown {
+    position: absolute;
+    bottom: 0%;
+    right: 15%;
+    z-index: 3;
+    margin-bottom: -3px;
+}
+
+.inDown {
+    animation: inDown 1s forwards;
+}
+
+@keyframes inDown {
+    0%{
+        transform: translateY(200px);
+        opacity: 0;
+    }
+}
+
+.star {
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    z-index: 3;
+}
+
+.aboutH2h-1 img{
+    max-width: 100%;
+}
+
+.aboutH2h-2 {
+    position: relative;
+    background: url(../images/bg-2.jpg);
+    background-size: auto;
+    height: 850px;
+    background-attachment: fixed;
+}
+
+.ab3Comic-1 {
+    position: absolute;
+    top: 10%;
+    left: 0px;
+
+}
+
+.ab3Comic-2 {
+    position: absolute;
+    top: 25%;
+    right: 0px;
+}
+
+.ab3Comic-3 {
+    position: absolute;
+    bottom: 10%;
+    left: 0px;
+}
+
+.ab2 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.ab2-title {
+    position: relative;
+    border:5px #FFAC55 solid;
+    height: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 6%;
+    margin-right: 8%;
+}
+
+.abtitle {
+    font-size: 35px;
+    font-weight: bold; 
+    line-height: 50px;
+    color: white;
+}
+
+.ab2Line {
+    content: "";
+    position: absolute;
+    background: #fabe00;
+    width: 0;
+    height: 4px;
+}
+
+.ab2-title p {
+    margin-top: 10px;
+    font-size: 18px;
+    line-height: 40px;
+    color: white;
+}
+
+.nun {
+    margin-top: 4%;
+    z-index: 3;
+}
+
+.nun img {
+    max-width: 100%;
+}
+
+
+.aboutH2h-3 {
+    background: url(../images/bg-3.jpg);
+    background-size: auto;
+    height: 1450px;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.ab3 {
+    display: flex;
+    justify-content: center;
+    padding-top: 6%;
+    z-index: 4;
+}
+
+.ab3-area1, 
+.ab3-area2,
+.ab3-area4,
+.ab3-area5
+{
+    width: 480px;
+    margin: 0 20px;
+    position: relative;
+    z-index: 4;
+}
+
+.ab3Title {
+    border:5px #1758a7 solid;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 7% 15%;
+}
+
+
+.ab3H2 {
+    display: flex;
+    position: relative;
+}
+
+.ab3H2 h2, .counter {
+    font-size: 30px;
+    font-weight: bold; 
+    color: #1758a7;
+    padding-top: 3px;
+}
+
+.chack img {
+    width: 30px;
+}
+
+.aboutH2h-3 h3 {
+    color: #fff;
+    font-size: 20px;
+    padding-left: 30px;
+    margin: 5px 0;
+}
+
+.ab3Line {
+    content: "";
+    position: absolute;
+    background: #1758a7;
+    width: 0;
+    height: 4px;
+    margin: 5px 30px;
+}
+
+.aboutH2h-3 p {
+    font-size: 15px;
+    color: #1758a7;
+    padding: 25px 30px;
+    line-height: 30px;
+    font-weight: bold;
+}
+
+.ab3-box {
+    margin: 10px;
+}
+
+.abButton {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.abButton input {
+    display: inline-block;
+    outline: none;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 50%;
+    border-radius: 500px;
+    transition-property: background-color,border-color,color,box-shadow,filter;
+    transition-duration: .3s;
+    border: 1px solid transparent;
+    letter-spacing: 2px;
+    min-width: 160px;
+    text-transform: uppercase;
+    white-space: normal;
+    font-weight: 700;
+    text-align: center;
+    padding: 17px 48px;
+    color: #fff;
+    background-color: #ff59a7;
+    height: 48px;
+    animation: jittery 4s infinite;
+}
+
+@keyframes jittery {
+	5%,
+	50% {
+		transform: scale(1);
+	}
+	10% {
+		transform: scale(0.9);
+	}
+	15% {
+		transform: scale(1.15);
+	}
+	20% {
+		transform: scale(1.15) rotate(-5deg);
+	}
+	25% {
+		transform: scale(1.15) rotate(5deg);
+	}
+	30% {
+		transform: scale(1.15) rotate(-3deg);
+	}
+	35% {
+		transform: scale(1.15) rotate(2deg);
+	}
+	40% {
+		transform: scale(1.15) rotate(0);
+	}
+}
+
+
+.abButton input:hover{
+    transform: scale(1.04);
+    background-color: #1758a7;
+}
+
+/* 圓圈進度條 */
+
+
+.progress {
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+.procent {
+    font-size: 30px;
+    transform: translate(-50%, -50%);
+    color: #1758a7;
+}
+  
+.procent::after {
+    content: '%';
+}
+  
+.canvas-wrap {
+    position: relative;
+    width: 150px;
+}
+
+.circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 150px;
+    position: relative;
+    text-align: center;
+}
+
+.circle-text {
+    position: absolute;
+    z-index: 1;
+}
+
+
+.progress h4 {
+    margin: 5px;
+    color: #1758a7;
+    font-weight: bold;
+}
+
+
+.progress-text {
+    padding: 0 10px;
+    line-height: 20px;
+    font-size: 15px;
+    text-align: center;
+    color: #1758a7;
+    font-weight: bold;
+}
+
+.ab3-2 {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+    font-weight: bold;
+}
+
+.ab3-area3 {
+    font-size: 30px;
+    font-weight: bold; 
+    color: #1758a7;
+    text-align: center;
+    margin-top: 60px;
+}
+
+
+.work {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.work-box {
+    padding: 10px 10%;
+}
+
+.work-box p {
+    padding: 0;
+    text-align: center;
+    line-height: 20px;
+}
+
+.work img {
+    width: 120px;
+}
+
+.ab3-area5 h2{
+    line-height: 40px;
+}
+
+.ab3-area5 p {
+    padding-left: 42px;
+}
+
+.e-commerce {
+    display: flex;
+    justify-content: center;
+}
+
+.e-commerce img {
+    width: 200px;
+}
+
+.aboutH2h-4 {
+    position: relative;
+    background: url(../images/bg-2.jpg) ;
+    background-size: auto;
+    height: 700px;
+    background-attachment: fixed;
+}
+
+
+.ab4 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    top:-120px;
+    margin-right: 80px;
+}
+
+.priest img{
+    width: 700px;
+}
+
+.priest {
+    margin-right: -50px;
+}
+
+.pay {
+    width: 400px;
+    height: 510px;
+    background-color: #fff;
+    padding: 45px 30px 30px;
+    border-radius: 20px 20px 0 0;
+    margin-top: 250px;
+}
+
+.pay h1 {
+    font-size: 30px;
+    font-weight: bold; 
+    color: #1758a7;
+    padding-bottom: 10px;
+
+}
+
+.ab4Line, .ab5Line {
+    content: "";
+    position: absolute;
+    background: #1758a7;
+    width: 0;
+    height: 4px;
+}
+
+.pay img {
+    width: 250px;
+    padding: 30px 0;
+}
+
+.pay p {
+    font-size: 20px;
+    color: #1758a7;
+    line-height: 50px;
+    font-weight: bold; 
+}
+
+
+.aboutH2h-5 {
+    position: relative;
+    background: url(../images/bg-3.jpg);
+    height: auto;
+    background-attachment: fixed;
+}
+
+.ab5Comic-1 {
+    position: absolute;
+    top: 10%;
+    left: 0px;
+    opacity: 30%;
+}
+
+.ab5Comic-2 {
+    position: absolute;
+    bottom: 10%;
+    right: 0px;
+    opacity: 30%;
+}
+
+
+.ab5 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding: 6% 10px;
+}
+
+
+.ab5-area {
+    width: 500px;
+}
+
+.ab5-box1 {
+    padding: 20px;
+    border-radius: 20px;
+    border: 4px solid #1758a7;
+}
+
+.ab5-box1 h1 {
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 50px;
+    color: white;
+}
+
+.ab5-box1 h2 {
+    color: #fff;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.unicorn img {
+    width: 550px;
+}
+
+.ab5-box2 {
+    padding: 20px;
+}
+
+.tick {
+    display: flex;
+    font-size: 20px;
+    color: #1758a7;
+    line-height: 50px;
+    font-weight: bold;
+}
+
+.aboutH2h-6 {
+    position: relative;
+    background: url(../images/bg-2.jpg);
+    background-size: auto;
+    height: auto;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+.aboutH2h-6 {
+    display: flex;
+    text-align: center;
+}
+
+.aboutH2h-6 h2 {
+    font-size: 30px;
+    font-weight: bold; 
+    color: #fabe00;
+    padding: 6% 0 20px;
+}
+
+.ab6-item {
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+    padding-bottom: 6%;
+}
+
+.item {
+    margin: 10px;
+    flex: 0 0 calc(30% - 25px);
+}
+
+.item a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.item img {
+    max-width: 100%;
+    padding: 10px 0;
+}
+
+
+.titleM {
+    position: relative;
+    display: none;
+}
+
+.nunM {
+    display: none;
+}
+
+
+@media screen and (min-width:2000px) {
+    .aboutH2h-1, .aboutH2h-2, .aboutH2h-4, .aboutH2h-6 {
+        background-size: 100%;
+    }
+    
+    .comicL {
+        left: 30%;
+    }
+
+    .comicDown, .comicTop {
+        right: 30%;
+    }
+
+    .star {
+        left: 37%;
+    }
+
+    .ab4 {
+        top: -50px;
+    }
+
+}
+
+
+
+
+@media screen and (max-width: 1200px) {
+
+
+    .comicDown, .comicTop {
+        right: 0;
+    }
+
+    .comicL {
+        left: 0;
+    }
+
+    .abtitle, .ab5-box1 h1 {
+        font-size: 27px;
+        
+    }
+
+    .ab2-title p  {
+        font-size: 17px;
+        line-height: 30px;
+    }
+
+    .aboutH2h-2 {
+        height: 700px;
+    }
+
+    .ab6-item {
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 991px) {
+    .title {
+        top: 20%;
+    }
+
+    .bgMno {
+        display: none;
+    }
+
+    .ab2-title {
+        width: 70%;
+        line-height: 30px;
+        margin: 30px;
+    }
+
+    .aboutH2h-2, .aboutH2h-3 {
+        height: auto;
+    }
+
+    .work-box {
+        padding: 10px 6%;        
+    }
+
+    .ab4 {
+        top: -50px;
+    }
+
+    .priest img {
+        width: 100%;
+    }
+
+    .unicorn img {
+        width: 400px;
+    }
+
+}
+
+
+
+@media screen and (max-width:767px) {
+
+    .comicDown img, .comicTop img, .comicL img {
+        max-width: 80%;
+    }
+
+    .comicL {
+        max-width: 68%;
+        left: 0;
+        bottom: 13%;
+    }
+
+    .title {
+        display: none;
+        
+    }
+
+    .comicDown, .comicTop {
+        margin-right: -120px;
+    }
+
+    .titleM {
+        top: 25%;
+        display: flex;
+        z-index: 4;
+        justify-content: center;
+    }
+
+    .ab2 {
+        flex-direction: column;
+    }
+
+    .ab2-title {
+        margin: 40px auto;
+    }
+
+    .nun {
+        display: none;
+    }
+
+    .nunM {
+        display: flex;
+        justify-content: center;
+        padding-bottom: 20px;
+    }
+
+    .nunM img {
+        max-width: 90%;
+    }
+
+    .ab3, .ab3-2,.progress {
+        flex-wrap: wrap;
+    }
+
+    .ab4 {
+        overflow: hidden;
+        flex-wrap: wrap;
+        margin: auto;
+        top: 30px;
+        height: 1000px;
+    }
+
+    .aboutH2h-4 {
+        height: 1000px;
+    }
+
+    .pay {
+        margin: 0 20px;
+        position: absolute;
+        bottom: -80px;
+        width: 70%;
+    }
+
+    .ab5 {
+        overflow: hidden;
+        flex-wrap: wrap;
+    }
+
+    .abtitle, .ab5-box1 h1 {
+        font-size: 25px;
+        line-height: 30px;
+        
+    }
+
+    .ab2-title p  {
+        font-size: 15px;
+        line-height: 30px;
+    }
+
+    .ab5-box1 h2 {
+        font-size: 18px;
+    }
+
+    .tick {
+        font-size: 18px;
+    }
+
+    .item {
+        flex: 0 0 calc(100% - 40px);
+    }
+
+
+}
