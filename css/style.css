@@ -221,6 +221,7 @@ body {
     background: #fabe00;
     width: 0;
     height: 4px;
+    margin: 5px 0;
 }
 
 .ab2-title p {
@@ -457,6 +458,7 @@ body {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    margin: 16px 0;
 }
 
 .work-box {
